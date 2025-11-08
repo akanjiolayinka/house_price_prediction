@@ -1,0 +1,24 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Data (adjust if you want to track processed datasets)
+data/
+
+# Models (keep pickled/binary models out of version control; commit code that recreates them)
+models/
+
+# Visual outputs (figures, reports)
+visuals/
+
+# If you want to keep the main notebook, exclude its folder ignore and explicitly whitelist:
+# !notebooks/house_price_prediction.ipynb
+# Currently we do NOT ignore notebooks/ so they will be tracked.
